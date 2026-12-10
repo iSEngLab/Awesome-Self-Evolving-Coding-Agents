@@ -73,6 +73,7 @@ This repository covers five groups of resources:
     - [1.3.1 Self-Play Co-Evolution](#131-self-play-co-evolution)
     - [1.3.2 Environment-Reward RL](#132-environment-reward-rl)
     - [1.3.3 Harness Co-Evolution](#133-harness-co-evolution)
+    - [1.3.4 Environment-Verified Supervised Fine-Tuning](#134-environment-verified-supervised-fine-tuning)
 - [3. Benchmarks and Empirical Studies](#3-benchmarks-and-empirical-studies)
   - [3.1 Repository-Level Software Engineering Benchmarks](#31-repository-level-software-engineering-benchmarks)
   - [3.2 General Coding Benchmarks](#32-general-coding-benchmarks)
@@ -276,6 +277,10 @@ This repository covers five groups of resources:
 
 1. [Harness-R1: Learning to Edit Executable Runtime Harnesses from Agent Failure Trajectories](https://arxiv.org/abs/2608.02276) `[2026-arXiv]` · [\[Code\]](https://github.com/DeepExperience/Harness-R1)
 2. [HELIX: Model-Harness Co-evolution for Recursive Self-Improvement](https://arxiv.org/abs/2608.13951) `[2026-arXiv]` · [\[Code\]](https://github.com/HKUDS/HELIX)
+
+#### 1.3.4 Environment-Verified Supervised Fine-Tuning
+
+1. [WebWorld: The Browser as a World Model for Self-Improving Web Code](https://arxiv.org/abs/2608.30530) `[2026-EMNLP]`
 
 <a id="3-benchmarks-and-empirical-studies"></a>
 
