@@ -403,6 +403,7 @@ These products and open-source tools support **persistent memory**, **reusable s
 | **[Replit Agent](https://docs.replit.com/teams/custom-templates)** | **Replit**<br>`2025–2026` | 🔵 **Assets**<br>`Memory` · `Skill` · `Context` | Maintains **`replit.md`** and creates reusable skills. | [Announcement](https://docs.replit.com/updates/2025/07/11/changelog) |
 | **[OpenClaw](https://docs.openclaw.ai/concepts/memory)** | **OpenClaw Foundation / Community**<br>`2026` | 🔵 **Assets**<br>`Memory` | Consolidates session notes into **persistent memory**. | [Coding integration](https://github.com/openclaw/openclaw/blob/main/skills/coding-agent/SKILL.md)<br>[Code](https://github.com/openclaw/openclaw) |
 | **[Cline Memory Bank](https://cline.bot/blog/memory-bank-how-to-make-cline-an-ai-agent-that-never-forgets)** | **Cline / Community**<br>`2025` | 🔵 **Assets**<br>`Memory` · `Context` | Maintains **structured project memory** through configured instructions. | [Documentation](https://docs.cline.bot/best-practices/memory-bank) |
+| [ReMynd](https://remyndai.com) | Desktop app that gives your computer local photographic memory for you and your AI agents; works with Claude Code, Codex, or any MCP agent on the free plan. | - | - | - |
 
 > **From memory to architecture:** Most products adapt assets such as memory, skills, and context. Prime Agent and DeepSeek Harness also expose mechanisms for modifying the surrounding agent harness.
 
