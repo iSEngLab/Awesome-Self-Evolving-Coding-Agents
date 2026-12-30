@@ -272,6 +272,7 @@ This repository covers five groups of resources:
 1. [Agent-RLVR: Training Software Engineering Agents via Guidance and Environment Rewards](https://arxiv.org/abs/2506.11425) `[2026-ICLR]`
 2. [SWE-RL: Advancing LLM Reasoning via Reinforcement Learning on Open Software Evolution](https://arxiv.org/abs/2502.18449) `[2025-NeurIPS]` · [\[Code\]](https://github.com/facebookresearch/swe-rl)
 3. [Self-Improving Language Models for Evolutionary Program Synthesis: A Case Study on ARC-AGI (SOAR)](https://arxiv.org/abs/2507.14172) `[2025-ICML]` · [\[Code\]](https://github.com/flowersteam/SOAR)
+4. [Tail-Likelihood Reinforcement Learning (TailRL)](https://arxiv.org/abs/2609.02987) `[2026-arXiv]` · [\[Code\]](https://github.com/Zanette-Labs/TailRL)
 
 #### 1.3.3 Harness Co-Evolution
 
